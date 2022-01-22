@@ -1,0 +1,1 @@
+Hi :smile: I keep some notes here with some commands I find useful on a typical GNU/Linux system.
