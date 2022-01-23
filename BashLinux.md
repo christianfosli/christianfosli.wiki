@@ -100,6 +100,11 @@ Bash / Linux / GNU tools quick ref
 
 * Show notification list: `<super> v`
 
+* Send notification from terminal:
+  ```bash
+  notify-send 'Hello world' 'the command has finished'
+  ```
+
 * Lock screen: `<super> l`
 
 * Screenshot region and put into clipboard: `<control> <shift> <print>`
