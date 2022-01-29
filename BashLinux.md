@@ -127,6 +127,8 @@ Bash / Linux / GNU tools quick ref
 
 * resize panes `Ctrl-b alt-arrows`
 
+* popup `tmux display-popup [-E 'python']`
+
 ## alacritty :keyboard:
 
 * Launch vi mode: Ctrl Shift Space
