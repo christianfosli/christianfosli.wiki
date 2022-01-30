@@ -82,6 +82,8 @@ Bash / Linux / GNU tools quick ref
 
 * Activities overview: `<super>`
 
+* Move focus to menubar: `<super> <f10>`
+
 * Move focus between window and menubar: `<control> <alt> <tab>`
 
 * Switch between windows: `<super> <tab>`
@@ -110,6 +112,8 @@ Bash / Linux / GNU tools quick ref
 * Screenshot region and put into clipboard: `<control> <shift> <print>`
 
 * Screenshot window and put into clipboard: `<control> <alt> <print>`
+
+* Toggle zoom: `<alt> <super> 8`
 
 ## tmux :computer:
 
