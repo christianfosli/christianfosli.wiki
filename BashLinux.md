@@ -76,7 +76,10 @@ Bash / Linux / GNU tools quick ref
 * Allow insecure TLS connections (i.e. untrusted certs): `-k` | `--insecure`
 
 * STDIN as body: `-d@-`.
-  E.g. `cat f.json | curl -H "Content-Type: application/json" -d@- http://api`
+  E.g. `cat f.json | curl -H "Content-Type: application/json" -d @- http://api`
+
+* Coming in 7.82 - json:
+  `jo name=christian tool=curl | curl --json @- http://api | jq`
 
 ## Gnome :framed_picture:
 
