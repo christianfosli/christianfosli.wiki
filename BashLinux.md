@@ -128,7 +128,7 @@ Bash / Linux / GNU tools quick ref
 
 * new pane `Ctrl-b "` or `Ctrl-b %`
 
-* move pane to a new window `Ctrl-b !`
+* break out pane to a new window `Ctrl-b !`
 
 * toggle layouts `Ctrl-b <space>`
 
