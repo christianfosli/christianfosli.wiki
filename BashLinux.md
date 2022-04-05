@@ -112,9 +112,9 @@ Bash / Linux / GNU tools quick ref
 
 * Lock screen: `<super> l`
 
-* Screenshot region and put into clipboard: `<control> <shift> <print>`
+* Screenshot...: `<PrintScreen>`
 
-* Screenshot window and put into clipboard: `<control> <alt> <print>`
+* Project external displays: `<super> P`
 
 * Toggle zoom: `<alt> <super> 8`
 
