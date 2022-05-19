@@ -78,8 +78,10 @@ Bash / Linux / GNU tools quick ref
 * STDIN as body: `-d@-`.
   E.g. `cat f.json | curl -H "Content-Type: application/json" -d @- http://api`
 
-* Coming in 7.82 - json:
+* json (curl >= 7.82):
   `jo name=christian tool=curl | curl --json @- http://api | jq`
+
+* Override dns resolve: `curl https://domain.example --connect-to domain.example:443:203.0.113.81:443`
 
 ## Gnome :framed_picture:
 
