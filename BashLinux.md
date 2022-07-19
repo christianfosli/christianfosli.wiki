@@ -109,7 +109,7 @@ Bash / Linux / GNU tools quick ref
 
 * Send notification from terminal:
   ```bash
-  notify-send 'Hello world' 'the command has finished'
+  $ notify-send 'Hello world' 'the command has finished'
   ```
 
 * Lock screen: `<super> l`
@@ -134,7 +134,10 @@ Bash / Linux / GNU tools quick ref
 
 * toggle layouts `Ctrl-b <space>`
 
-* resize pane `Ctrl-b :resize-pane -{L|R|D|U} {cellSize}`
+* resize pane `Ctrl-b :resize-pane -{L|R|D|U} {cellSize}`. Can also be done from the shell:
+  ```bash
+  $ tmux resize-pane -R 10
+  ```
 
 * resize panes `Ctrl-b alt-arrows`
 
