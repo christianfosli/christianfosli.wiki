@@ -134,6 +134,8 @@ Bash / Linux / GNU tools quick ref
 
 * toggle layouts `Ctrl-b <space>`
 
+* resize pane `Ctrl-b :resize-pane -{L|R|D|U} {cellSize}`
+
 * resize panes `Ctrl-b alt-arrows`
 
 * popup `tmux display-popup [-E 'python']`
