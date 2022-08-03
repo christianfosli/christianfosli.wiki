@@ -55,33 +55,28 @@ Bash / Linux / GNU tools quick ref
 * Copy files between local computer and remote 
   `scp $file username@ip:/home/$dir` or `scp username@ip:/home/$file $localdir`
 
-### Good-to-know cURL options
+## tmux :computer:
 
-* Download to file using filename from URL: `-O` | `--remote-name`
+* list sessions `tmux ls` or `Ctrl-b s`
 
-* Silent: `-s` | `--silent`. Don't show the progress bar.
+* attach `tmux attach #`
 
-* Follow redirects: `-L` | `--location`
+* rename window `Ctrl-b ,`
 
-* Retries: `--retry <n>`
+* new pane `Ctrl-b "` or `Ctrl-b %`
 
-* Fail silently on HTTP errors / bad status codes: `-f` | `--fail`
+* break out pane to a new window `Ctrl-b !`
 
-* Include response headers in output: `-i` | `--include`
+* toggle layouts `Ctrl-b <space>`
 
-* Username/password: `-u username:pass`
+* resize pane `Ctrl-b :resize-pane -{L|R|D|U} {cellSize}`. Can also be done from the shell:
+  ```bash
+  $ tmux resize-pane -R 10
+  ```
 
-* Client certs: `--cert cert-w-key.pem:password` or `--cert cert.crt --key key.key`
+* resize panes `Ctrl-b alt-arrows`
 
-* Allow insecure TLS connections (i.e. untrusted certs): `-k` | `--insecure`
-
-* STDIN as body: `-d@-`.
-  E.g. `cat f.json | curl -H "Content-Type: application/json" -d @- http://api`
-
-* json (curl >= 7.82):
-  `jo name=christian tool=curl | curl --json @- http://api | jq`
-
-* Override dns resolve: `curl https://domain.example --connect-to domain.example:443:203.0.113.81:443`
+* popup `tmux display-popup [-E 'python']`
 
 ## Gnome :framed_picture:
 
@@ -119,29 +114,6 @@ Bash / Linux / GNU tools quick ref
 * Project external displays: `<super> P`
 
 * Toggle zoom: `<alt> <super> 8`
-
-## tmux :computer:
-
-* list sessions `tmux ls` or `Ctrl-b s`
-
-* attach `tmux attach #`
-
-* rename window `Ctrl-b ,`
-
-* new pane `Ctrl-b "` or `Ctrl-b %`
-
-* break out pane to a new window `Ctrl-b !`
-
-* toggle layouts `Ctrl-b <space>`
-
-* resize pane `Ctrl-b :resize-pane -{L|R|D|U} {cellSize}`. Can also be done from the shell:
-  ```bash
-  $ tmux resize-pane -R 10
-  ```
-
-* resize panes `Ctrl-b alt-arrows`
-
-* popup `tmux display-popup [-E 'python']`
 
 ## alacritty :keyboard:
 
