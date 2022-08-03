@@ -1,3 +1,7 @@
 Hi :smile:
-I keep some notes here. Mostly commands I find useful on a GNU/Linux system,
-but also some programming related things.
+I keep some notes here.
+Commands I find useful on a GNU/Linux system and some other development related things.
+
+### Note to self
+
+This wiki contains public notes only. Non-public notes are kept elsewhere.
