@@ -101,3 +101,11 @@ Open help-page: `git help command`
   * Delete remote branch  `git push <remote> -d <branch>`
 
   * Update submodules     `git submodule update` or `git submodule update --remote`
+
+* Finding commits
+
+  * Search by author: `git log --author <name>`
+
+  * Search by commit message: `git log --grep <regexp>`
+
+  * Search by patch text (i.e. diff content): `git log -G <regexp>`
