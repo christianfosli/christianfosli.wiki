@@ -6,9 +6,11 @@ Open help-page: `git help command`
 
   * Check what's up       `git status`
 
-  * See what happened     `git log [--graph --all --date=human --stat]`)
+  * See what happened     `git log [--graph --date=human --stat]`)
 
-    * one-line commits: `git log [--graph --all] --oneline`
+    * one-line commits: `git log [--graph] --oneline`
+
+    * show the patch: `git log [--graph] -p`
 
   * Add files to stage    `git add filename`
 
