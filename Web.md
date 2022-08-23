@@ -24,3 +24,7 @@
 Web authentication using public key cryptography instead of passwords
 
 * [Guide](https://webauthn.guide/)
+
+## Patterns
+
+Check [patterns.dev](https://patterns.dev)
