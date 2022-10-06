@@ -85,6 +85,8 @@ Open help-page: `git help command`
 
      `git rebase -i HEAD~n`
 
+  * Rebase _and_ update intermediate "feature branches" `git rebase --update-refs`
+
 * Remotes
 
   * Fetch latest changes  `git fetch <remote>`
