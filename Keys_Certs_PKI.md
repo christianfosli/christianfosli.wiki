@@ -30,3 +30,7 @@ Similar to `openssl` but with better UX.
 
   * Problem: [Azure DevOps only supports legacy ssh-rsa](https://developercommunity.visualstudio.com/t/support-non-rsa-keys-for-ssh-authentication/365980)
     [Round 2](https://developercommunity.visualstudio.com/t/Git-SSH-access-offers-weak-algorithms-r/1547526)
+
+## How does EC cryptography actually work?
+
+https://blog.boot.dev/cryptography/elliptic-curve-cryptography/
