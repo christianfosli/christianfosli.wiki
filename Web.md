@@ -25,6 +25,12 @@ Web authentication using public key cryptography instead of passwords
 
 * [Guide](https://webauthn.guide/)
 
+## FedCM
+
+Federated credential management without needing third-party cookies.
+
+* [Blog post](https://developer.chrome.com/blog/fedcm-shipping/)
+
 ## Patterns
 
 Check [patterns.dev](https://patterns.dev)
