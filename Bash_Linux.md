@@ -119,6 +119,10 @@ Bash / Linux / GNU tools quick ref
 
 * Launch vi mode: Ctrl Shift Space
 
-## systemctl :control_knobs:
+## systemctl & UEFI/BIOS :control_knobs:
 
-* Boot into UEFI/BIOS: `systemctl reboot --firmware-setup`
+* Boot into UEFI/BIOS: `sudo systemctl reboot --firmware-setup`
+
+* See boot order `sudo efibootmgr`
+
+* Boot next `sudo efibootmgr --bootnext XXXX`
