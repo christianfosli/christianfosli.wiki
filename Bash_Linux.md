@@ -32,7 +32,9 @@ Bash / Linux / GNU tools quick ref
 
 * Search for "pattern" and print matching lines: `grep`. Hint: ripgrep `rg` is easier to use and super fast.
 
-* Find files by filename: `find . -name "pattern"`.
+* Find files by filename: `find . -name Foo.txt`.
+
+  * Find files case insensitive filename: `find . -iname "*foo*txt"`
 
   * Or use a fuzzy finder (fzf/skim/neovim telescope).
 
