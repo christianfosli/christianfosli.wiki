@@ -15,6 +15,13 @@
   
   * [Expainer](https://github.com/w3c/window-placement/blob/main/EXPLAINER.md)
 
+## Chrome & Web news
+
+* https://web.dev
+
+  * Check https://web.dev/learn for tutorials :smile: e.g. https://web.dev/learn/pwa/ to learn about
+    progressive web apps
+
 ## "New" HTML elements
 
 * `<dialog>` [mdn](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog)
