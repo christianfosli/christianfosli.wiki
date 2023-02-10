@@ -117,6 +117,10 @@ Bash / Linux / GNU tools quick ref
 
 * Toggle zoom: `<alt> <super> 8`
 
+* Emoji picker:  `<windows> <.> <keyword> <space> <space>`
+
+  * Note: Does not work in all applications. E.g. Currently doesn't work in Chrome.
+
 ## alacritty :keyboard:
 
 * Launch vi mode: Ctrl Shift Space
