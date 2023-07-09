@@ -34,6 +34,8 @@ Open help-page: `git help command`
       git diff aaa111...bbb222
       ```
 
+    * Exclude specific file from diff: `git diff -- . ':!package-lock.json'` or `git show HEAD -- . ':!Cargo.lock'`
+
   * Commit stage to current branch `git commit`
 
     * Commit all tracked files with changes: `git commit -a`
